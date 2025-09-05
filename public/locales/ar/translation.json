@@ -1,0 +1,19 @@
+{
+    "Damascus": "دمشق",
+    "Aleppo": "حلب",
+    "Quneitra": "القنيطرة",
+    "max":"الكبرى",
+    "min":"الصغرى",
+    "clear sky": "سماء صافية",
+    "few clouds": "غيوم متوسطة",
+    "scattered clouds": "غيوم متفرقة",
+    "broken clouds": "غيوم مكسرة",
+    "overcast clouds": "سماء ملبدة بالغيوم",
+
+    "shower rain": "أمطار متفرقة",
+    "rain": "أمطار",
+    "thunderstorm": "عاصفة رعدية",
+    "snow": "ثلوج",
+    "mist": "ضباب"
+  
+}
